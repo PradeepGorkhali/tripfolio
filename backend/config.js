@@ -3,8 +3,9 @@ import path from 'path';
 import { fileURLToPath } from 'url';
 import dotenv from 'dotenv';
 
-const __filename = fileURLToPath(import.meta.url);
-const __dirname = path.dirname(__filename);
+const moduleUrl = import.meta.url;
+const __dirname =
+  typeof moduleUrl === 'string' ? path.dirname(fileURLToPath(moduleUrl)) : process.cwd();
 
 export const ROOT_DIR = path.resolve(__dirname, '..');
 export const BACKEND_DIR = __dirname;
