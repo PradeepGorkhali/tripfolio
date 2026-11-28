@@ -1,0 +1,11 @@
+{
+  "name": "Trailfolio",
+  "description": "A trip portfolio and route logbook for trekkers, hikers, and travelers to map waypoints, capture snaps, record notes, and share journeys publicly.",
+  "requestFramePermissions": [
+    "geolocation",
+    "camera"
+  ],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
