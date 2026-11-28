@@ -90,24 +90,15 @@ export function PWAInstallButton({ variant = 'header' }) {
               <div className="space-y-3 text-sm text-[#475569] leading-relaxed">
                 <div className="p-3.5 rounded-xl bg-[#F6F7FB] border border-[#E2E8F0] space-y-1.5">
                   <p className="text-xs font-semibold text-[#0F172A]">
-                    Direct Android Install (Chrome)
+                    Install from Chrome
                   </p>
                   <p className="text-xs leading-relaxed">
-                    Open your live app URL in <strong className="text-[#0F172A]">Chrome</strong>
-                    , tap the <strong className="text-[#0F172A]">⋮ menu</strong> (top-right), and
-                    choose <strong className="text-[#0F172A]">Install app</strong> or{' '}
-                    <strong className="text-[#0F172A]">Add to Home screen</strong>.
-                  </p>
-                </div>
-                <div className="p-3.5 rounded-xl bg-[#EEF2FF]/70 border border-[#C7D2FE] space-y-1.5">
-                  <p className="text-xs font-semibold text-[#0F172A]">
-                    Need an Android .APK or Google Play .AAB?
-                  </p>
-                  <p className="text-xs leading-relaxed">
-                    Deploy this site over HTTPS, paste your live URL into{' '}
-                    <strong className="text-[#0F172A]">pwabuilder.com</strong> (or run Bubblewrap),
-                    and download a signed Android <strong className="text-[#0F172A]">.aab</strong>{' '}
-                    bundle for Google Play Store upload.
+                    If this button does not open the install prompt, open the live site in{' '}
+                    <strong className="text-[#0F172A]">Chrome</strong>, tap the{' '}
+                    <strong className="text-[#0F172A]">⋮ menu</strong>, and choose{' '}
+                    <strong className="text-[#0F172A]">Install app</strong> or{' '}
+                    <strong className="text-[#0F172A]">Add to Home screen</strong>. The site must
+                    be available over HTTPS with a valid web app manifest.
                   </p>
                 </div>
               </div>
