@@ -39,8 +39,8 @@ export default defineConfig(() => {
         ],
         manifest: {
           id: '/',
-          name: 'TripFolio — Trip, Hike & Trek Portfolio',
-          short_name: 'TripFolio',
+          name: 'Yatrafolio — Trip, Hike & Trek Portfolio',
+          short_name: 'Yatrafolio',
           description:
             'A trip portfolio and route logbook for trekkers, hikers, and travelers to map waypoints, capture snaps, record notes, and share journeys publicly.',
           lang: 'en',

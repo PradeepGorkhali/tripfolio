@@ -57,7 +57,7 @@ export function PWAInstallButton({ variant = 'header' }) {
             <div className="sm:hidden w-10 h-1 rounded-full bg-[#CBD5E1] mx-auto" />
             <div className="flex items-start justify-between gap-3">
               <div>
-                <p className="text-xs font-semibold text-[#4F46E5]">Install TripFolio</p>
+                <p className="text-xs font-semibold text-[#4F46E5]">Install Yatrafolio</p>
                 <h3 className="text-lg font-semibold text-[#0F172A]">
                   {isIOS ? 'Install on iPhone / iPad' : 'Install on Android Phone'}
                 </h3>

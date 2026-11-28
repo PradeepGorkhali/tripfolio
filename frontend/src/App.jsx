@@ -734,7 +734,7 @@ export default function App() {
               onClick={() => navigateTo({ kind: 'explore' })}
               className="text-lg font-bold tracking-tight text-[#0F172A] hover:text-[#4F46E5] whitespace-nowrap shrink-0 cursor-pointer trail-transition"
             >
-              TripFolio
+              Yatrafolio
             </button>
 
             {/* Zone 2: Clean single-line navigation links */}
@@ -928,7 +928,7 @@ export default function App() {
               <h1 className="text-xl font-semibold text-[#0F172A]">Super Admin Access Required</h1>
               <p className="text-sm text-[#475569]">
                 {authUser
-                  ? 'This console is restricted to the authorized TripFolio Super Admin account.'
+                  ? 'This console is restricted to the authorized Yatrafolio Super Admin account.'
                   : 'Sign in with the Super Admin Google account to access user and content controls.'}
               </p>
               <div className="flex justify-center gap-3">
@@ -1099,7 +1099,7 @@ export default function App() {
 
         <footer className="border-t border-[#E2E8F0] mt-16">
           <div className="max-w-[1360px] mx-auto px-4 sm:px-6 py-6 flex flex-col sm:flex-row items-center justify-between gap-4 text-xs text-[#475569]">
-            <span>TripFolio · Trip Portfolios for Trekkers, Hikers &amp; Travelers</span>
+            <span>Yatrafolio · Trip Portfolios for Trekkers, Hikers &amp; Travelers</span>
             <div className="flex items-center gap-4">
               <button
                 type="button"

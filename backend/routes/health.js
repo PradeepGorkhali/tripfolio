@@ -9,7 +9,7 @@ healthRouter.get('/health', async (_req, res) => {
   const mongo = await getMongoStatus();
   res.json({
     ok: true,
-    service: 'tripfolio-backend',
+    service: 'yatrafolio-backend',
     database: 'mongodb',
     mongoConfigured: mongo.configured,
     mongoConnected: mongo.connected,

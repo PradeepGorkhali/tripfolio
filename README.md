@@ -1,6 +1,6 @@
-# TripFolio deployment
+# Yatrafolio deployment
 
-TripFolio can run as a split deployment:
+Yatrafolio can run as a split deployment:
 
 - **API:** Netlify Functions backed by MongoDB Atlas.
 - **Frontend:** static Vite build uploaded to cPanel.
@@ -17,7 +17,7 @@ Copy `.env.example` to `.env` for local work. For production, configure the API 
 | `MONGODB_DB_NAME` | Netlify | Database name (defaults to `tripfolio`) |
 | `FIREBASE_PROJECT_ID` | Netlify | Firebase project ID used to verify Firebase ID tokens |
 | `CORS_ALLOWED_ORIGINS` | Netlify | Exact cPanel site origins, comma-separated, no paths |
-| `VITE_API_BASE_URL` | Frontend build | Netlify site origin, e.g. `https://tripfolio-api.netlify.app` |
+| `VITE_API_BASE_URL` | Frontend build | Netlify site origin, e.g. `https://yatrafolio-api.netlify.app` |
 | `VITE_GOOGLE_MAPS_API_KEY` | Frontend build | Optional browser Maps JavaScript API key |
 
 For `CORS_ALLOWED_ORIGINS`, include every frontend origin users may visit, for example:

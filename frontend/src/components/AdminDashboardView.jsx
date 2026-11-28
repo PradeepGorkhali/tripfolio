@@ -428,7 +428,7 @@ export function AdminDashboardView({
               className="inline-flex items-center gap-1 hover:text-[#0F172A] cursor-pointer"
             >
               <ArrowLeft className="w-3.5 h-3.5" />
-              <span>TripFolio</span>
+              <span>Yatrafolio</span>
             </button>
             <span aria-hidden="true">/</span>
             <span className="font-medium text-[#4F46E5]">Super Admin Console</span>

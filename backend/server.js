@@ -25,7 +25,7 @@ async function startServer() {
     app.get('/', (_req, res) => {
       res.json({
         ok: true,
-        service: 'tripfolio-backend',
+        service: 'yatrafolio-backend',
         mode: 'standalone-api',
         frontendDevUrl: 'http://localhost:5173',
         healthUrl: `http://localhost:${PORT}/api/health`,
@@ -72,7 +72,7 @@ async function startServer() {
 
   app.listen(PORT, '0.0.0.0', () => {
     console.log(
-      `TripFolio server listening on http://localhost:${PORT} (${
+      `Yatrafolio server listening on http://localhost:${PORT} (${
         STANDALONE_BACKEND ? 'standalone-api' : IS_PROD ? 'production' : 'development'
       })`
     );
@@ -80,6 +80,6 @@ async function startServer() {
 }
 
 startServer().catch((err) => {
-  console.error('Failed to start TripFolio server:', err);
+  console.error('Failed to start Yatrafolio server:', err);
   process.exit(1);
 });

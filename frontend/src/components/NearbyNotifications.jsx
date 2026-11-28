@@ -225,7 +225,7 @@ export function NotificationDrawerPanel({
               <div className="space-y-1">
                 <p className="text-sm font-semibold text-[#0F172A]">Location needed</p>
                 <p className="text-xs text-[#475569]">
-                  Allow GPS access or start a trip so TripFolio can notify you about travelers at up
+                  Allow GPS access or start a trip so Yatrafolio can notify you about travelers at up
                   to {MAX_NEARBY_PLACES} nearby places.
                 </p>
               </div>

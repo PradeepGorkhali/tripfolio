@@ -16,20 +16,20 @@ export function PrivacyPolicyView({ onBack }) {
         <header className="space-y-2 pb-5 border-b border-[#E2E8F0]">
           <div className="inline-flex items-center gap-2 text-xs font-semibold text-[#4F46E5]">
             <ShieldCheck className="w-4 h-4" />
-            <span>TripFolio Privacy &amp; Permissions Notice</span>
+            <span>Yatrafolio Privacy &amp; Permissions Notice</span>
           </div>
           <h1 className="text-2xl sm:text-3xl font-semibold tracking-tight text-[#0F172A]">
             Privacy Policy
           </h1>
           <p className="text-xs text-[#475569]">
-            Applies to TripFolio web and Android experiences.
+            Applies to Yatrafolio web and Android experiences.
           </p>
         </header>
 
         <section className="space-y-2 text-sm text-[#334155] leading-relaxed">
           <h2 className="text-base font-semibold text-[#0F172A]">1. Account Information</h2>
           <p>
-            When you sign in with Google, TripFolio receives your basic account identifier,
+            When you sign in with Google, Yatrafolio receives your basic account identifier,
             display name, and profile avatar to create your public explorer profile. Your email
             address is used solely for authentication and is not published on public trip cards or
             leaderboards.
@@ -39,7 +39,7 @@ export function PrivacyPolicyView({ onBack }) {
         <section className="space-y-2 text-sm text-[#334155] leading-relaxed">
           <h2 className="text-base font-semibold text-[#0F172A]">2. Location &amp; GPS Data</h2>
           <p>
-            TripFolio requests device location permission only when you tap{' '}
+            Yatrafolio requests device location permission only when you tap{' '}
             <strong className="text-[#0F172A]">Use GPS</strong> or{' '}
             <strong className="text-[#0F172A]">Current GPS</strong> to pin a starting point or
             reached waypoint. Location coordinates and elevations are stored only for trips you
@@ -60,7 +60,7 @@ export function PrivacyPolicyView({ onBack }) {
         <section className="space-y-2 text-sm text-[#334155] leading-relaxed">
           <h2 className="text-base font-semibold text-[#0F172A]">4. Third-Party Services</h2>
           <p>
-            TripFolio uses Google Firebase Authentication for account sign-in, MongoDB for trip and
+            Yatrafolio uses Google Firebase Authentication for account sign-in, MongoDB for trip and
             profile storage, Google Maps Platform for interactive mapping and place search, and
             Open-Meteo APIs to retrieve elevation and weather previews for pinned coordinates.
           </p>
