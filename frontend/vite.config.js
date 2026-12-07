@@ -149,6 +149,11 @@ export default defineConfig(() => {
         '/api': {
           target: process.env.VITE_API_PROXY_TARGET || 'http://localhost:5001',
           changeOrigin: true,
+          configure: (proxy) => {
+            proxy.on('proxyReq', (proxyReq) => {
+              proxyReq.removeHeader('origin');
+            });
+          },
         },
       },
     },
