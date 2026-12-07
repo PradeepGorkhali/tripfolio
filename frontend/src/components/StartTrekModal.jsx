@@ -9,6 +9,9 @@ import { CameraSnapModal } from './CameraSnapModal.jsx';
 import { PlaceSearchBox } from './maps/PlaceSearchBox.jsx';
 import { TrailMap } from './maps/TrailMap.jsx';
 
+const SECURE_CONTEXT_GPS_ERROR =
+  'GPS requires HTTPS. On this computer, open http://localhost:5173; on another device, use the HTTPS site.';
+
 export function StartTrekModal({ profile, onClose, onCreated }) {
   const [title, setTitle] = useState('');
   const [region, setRegion] = useState('');
@@ -61,6 +64,10 @@ export function StartTrekModal({ profile, onClose, onCreated }) {
   };
 
   const handleUseGps = () => {
+    if (window.isSecureContext === false) {
+      setError(SECURE_CONTEXT_GPS_ERROR);
+      return;
+    }
     if (!navigator.geolocation) {
       setError('Geolocation is not supported by your browser.');
       return;
@@ -84,9 +91,19 @@ export function StartTrekModal({ profile, onClose, onCreated }) {
         }
         setGpsLoading(false);
       },
-      () => {
+      (geoError) => {
         setGpsLoading(false);
-        setError('Unable to read GPS location. Search a place or click on the map instead.');
+        if (window.isSecureContext === false) {
+          setError(SECURE_CONTEXT_GPS_ERROR);
+        } else if (geoError.code === 1) {
+          setError('Location access is blocked. Allow location access in your browser settings and try again.');
+        } else if (geoError.code === 2) {
+          setError('Your device could not determine your location. Check that location services are enabled.');
+        } else if (geoError.code === 3) {
+          setError('GPS lookup timed out. Check that location services are enabled and try again.');
+        } else {
+          setError('Unable to read GPS location. Search a place or click on the map instead.');
+        }
       },
       { enableHighAccuracy: true, timeout: 10000 }
     );

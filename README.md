@@ -60,3 +60,5 @@ The Vite build embeds `VITE_API_BASE_URL` into the public JavaScript bundle, so 
 ## Local development
 
 At the repository root, `npm run dev` starts the combined local app. Alternatively, run the backend from `backend/` and the Vite frontend from `frontend/`; Vite proxies `/api/*` to `http://localhost:5001` by default. Leave `VITE_API_BASE_URL` empty for same-origin `/api` requests during local development.
+
+Browser GPS requires a secure context: use `http://localhost:5173` on the development computer, or use the HTTPS site when testing from another device.
